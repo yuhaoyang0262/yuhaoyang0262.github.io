@@ -104,7 +104,7 @@ h1:before, .anchor:before {
     margin-top: .5em;
     margin-left: -.5em;
     color: white;
-    background-color: #b4472e;
+    background-color: #1f3a68;
     font-size: .8em;
 }
 
@@ -308,7 +308,7 @@ h1:before, .anchor:before {
         width: 2.2em;
         height: 3px;
         margin-top: .35em;
-        background: #b4472e;
+        background: #1f3a68;
         border-radius: 2px;
     }
 }
@@ -316,7 +316,7 @@ h1:before, .anchor:before {
     border-radius: 14px;
 }
 .page__content ul li em:first-child {
-    color: #b4472e;
+    color: #1f3a68;
     font-style: normal;
     font-weight: 600;
 }
@@ -329,7 +329,7 @@ h1:before, .anchor:before {
 }
 .hero-cn { color: #8a8f95; font-weight: 400; }
 .hero-role { margin: 0; color: #4f5b66; font-weight: 600; }
-.hero-motto { margin: .6em 0 0; padding-left: .8em; border-left: 3px solid #e6e1dc; color: #6b7178; font-style: italic; font-size: .92em; line-height: 1.55; }
+.hero-motto { margin: .6em 0 0; padding-left: .8em; border-left: 3px solid #dbe2ee; color: #6b7178; font-style: italic; font-size: .92em; line-height: 1.55; }
 
 /* ---- research cards ---- */
 .research-grid {
@@ -339,15 +339,15 @@ h1:before, .anchor:before {
     margin-bottom: 1em;
 }
 .research-card {
-    border: 1px solid #e6e1dc; border-left: 3px solid #b4472e;
-    border-radius: 8px; padding: 12px 14px; background: #fdfbf9;
+    border: 1px solid #dbe2ee; border-left: 3px solid #1f3a68;
+    border-radius: 8px; padding: 12px 14px; background: #f6f8fc;
     strong { display: block; margin-bottom: .3em; }
     p { margin: 0; font-size: .85em; color: #4f5b66; line-height: 1.5; }
 }
 
 /* ---- publication cards ---- */
 .pub-card {
-    border: 1px solid #e6e1dc; border-radius: 8px;
+    border: 1px solid #dbe2ee; border-radius: 8px;
     padding: 12px 16px; margin-bottom: 14px;
     transition: box-shadow .15s ease;
     &:hover { box-shadow: 0 3px 12px rgba(0,0,0,.07); }
@@ -355,7 +355,7 @@ h1:before, .anchor:before {
 }
 .pub-card-meta { font-size: .78em; margin-bottom: .3em; }
 .venue {
-    display: inline-block; color: #fff; background: #b4472e;
+    display: inline-block; color: #fff; background: #1f3a68;
     padding: 1px 8px; border-radius: 3px; margin-right: 8px; font-weight: 600;
 }
 .pub-role { color: #8a8f95; }
@@ -363,9 +363,9 @@ h1:before, .anchor:before {
 .pub-summary { color: #4f5b66; }
 .pub-links a {
     display: inline-block; margin-right: 6px; padding: 0 8px;
-    border: 1px solid #c9c2bb; border-radius: 3px; font-size: .9em;
+    border: 1px solid #c3cddd; border-radius: 3px; font-size: .9em;
     color: #333; text-decoration: none;
-    &:hover { color: #b4472e; border-color: #b4472e; }
+    &:hover { color: #1f3a68; border-color: #1f3a68; }
 }
 
 /* pub card with teaser image */
