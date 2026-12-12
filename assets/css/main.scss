@@ -104,7 +104,7 @@ h1:before, .anchor:before {
     margin-top: .5em;
     margin-left: -.5em;
     color: white;
-    background-color: #00369f;
+    background-color: #b4472e;
     font-size: .8em;
 }
 
@@ -296,4 +296,27 @@ h1:before, .anchor:before {
 
 .wbcd-award-image {
     max-width: 520px;
+}
+
+/* ---- Haoyang: small personal tweaks on top of the template ---- */
+.page__content h1 {
+    border-bottom: none;
+    padding-bottom: .2em;
+    &::after {
+        content: '';
+        display: block;
+        width: 2.2em;
+        height: 3px;
+        margin-top: .35em;
+        background: #b4472e;
+        border-radius: 2px;
+    }
+}
+.author__avatar img {
+    border-radius: 14px;
+}
+.page__content ul li em:first-child {
+    color: #b4472e;
+    font-style: normal;
+    font-weight: 600;
 }
