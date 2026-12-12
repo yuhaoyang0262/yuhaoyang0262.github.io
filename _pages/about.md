@@ -12,7 +12,6 @@ redirect_from:
 
 <div class="hero">
   <h1 class="hero-name">Haoyang Yu <span class="hero-cn">| 于昊洋</span></h1>
-  <p class="hero-role">Undergraduate @ Shandong University · School of Information Science and Engineering</p>
   <p class="hero-motto">Standing at the intersection of deep learning and control theory, I believe robotics research has come to a turning point. I want to build next-generation decision-making systems for robots that are intelligent and trustworthy.</p>
 </div>
 
@@ -76,11 +75,11 @@ I'm Haoyang Yu, an undergraduate student at the [School of Information Science a
 # Honors 🏆
 
 - *2026.12* National Scholarship
-- *2026.11* Chinese Mathematics Competitions (CMC), Second Prize
+- *2026.11* Chinese Mathematics Competitions (CMC), Second Prize (Shandong)
 - *2026.08* National Undergraduate Electronics Design Contest, First Prize (Shandong)
 - *2026* National College Smart Car Competition (5G Communication), Second Prize (North Region)
 - *2025.12* National Scholarship
-- *2025.11* Chinese Mathematics Competitions (CMC), First Prize
+- *2025.11* Chinese Mathematics Competitions (CMC), First Prize (Shandong)
 
 <span class='anchor' id='contact'></span>
 
