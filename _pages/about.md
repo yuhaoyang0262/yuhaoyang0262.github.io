@@ -13,15 +13,12 @@ redirect_from:
 <div class="hero">
   <h1 class="hero-name">Haoyang Yu <span class="hero-cn">| 于昊洋</span></h1>
   <p class="hero-role">Undergraduate @ Shandong University · School of Information Science and Engineering</p>
-  <!-- <p class="hero-motto">“座右铭写这里”</p> -->
+  <p class="hero-motto">Standing at the intersection of deep learning and control theory, I believe robotics research has come to a turning point. I want to build next-generation decision-making systems for robots that are intelligent and trustworthy.</p>
 </div>
 
 # About Me 🧑‍💻
 
-<!-- TODO: 草稿，按你的真实经历改 -->
 I'm Haoyang Yu, an undergraduate student at the [School of Information Science and Engineering](https://www.ise.sdu.edu.cn/), [Shandong University](https://www.en.sdu.edu.cn/). I am currently a research intern at [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/).
-
-My research interests lie in **embodied AI** and **robot learning**, including vision-language-action (VLA) models, agentic robotics, reinforcement learning, text-to-motion generation and humanoid robots, egocentric learning, and continual learning.
 
 <span class='anchor' id='research'></span>
 
@@ -30,19 +27,19 @@ My research interests lie in **embodied AI** and **robot learning**, including v
 <div class="research-grid">
   <div class="research-card">
     <strong>Vision-Language-Action Models</strong>
-    <p>Generalist robot policies, with reinforcement learning post-training and continual learning of new skills.</p>
+    <p>VLA policies · RL post-training · continual learning</p>
   </div>
   <div class="research-card">
     <strong>Agentic Robotics</strong>
-    <p>Coding agents built on multimodal large models as closed-loop policies for long-horizon mobile manipulation.</p>
+    <p>Coding agents for long-horizon mobile manipulation</p>
   </div>
   <div class="research-card">
     <strong>Humanoid &amp; Text-to-Motion</strong>
-    <p>Generating motion from language and turning it into physically executable humanoid behaviors.</p>
+    <p>Language-driven motion generation and humanoid control</p>
   </div>
   <div class="research-card">
     <strong>Egocentric Learning</strong>
-    <p>Learning from egocentric human video and perception to scale up robot learning.</p>
+    <p>Learning robot skills from egocentric human data</p>
   </div>
 </div>
 
@@ -74,16 +71,19 @@ My research interests lie in **embodied AI** and **robot learning**, including v
 
 - **Shandong University**, Undergraduate, School of Information Science and Engineering *(2024.9 – Present)*
 
-<!-- 有奖项时取消注释：
 <span class='anchor' id='honors'></span>
 
 # Honors 🏆
 
-- *2025.xx* 奖项名称
--->
+- *2026.12* National Scholarship
+- *2026.11* Chinese Mathematics Competitions (CMC), Second Prize
+- *2026.08* National Undergraduate Electronics Design Contest, First Prize (Shandong)
+- *2026* National College Smart Car Competition (5G Communication), Second Prize (North Region)
+- *2025.12* National Scholarship
+- *2025.11* Chinese Mathematics Competitions (CMC), First Prize
 
 <span class='anchor' id='contact'></span>
 
 # Contact 💬
 
-Feel free to reach me at [2834364656@qq.com](mailto:2834364656@qq.com) for academic discussion or collaboration.
+Email: [2834364656@qq.com](mailto:2834364656@qq.com)
