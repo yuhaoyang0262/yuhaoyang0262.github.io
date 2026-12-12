@@ -13,7 +13,7 @@ redirect_from:
 <div class="hero">
   <h1 class="hero-name">Haoyang Yu <span class="hero-cn">| 于昊洋</span></h1>
   <p class="hero-role">Undergraduate @ Shandong University · School of Information Science and Engineering</p>
-  <p class="hero-motto">“TODO: 写一句你喜欢的话”</p>
+  <!-- <p class="hero-motto">“座右铭写这里”</p> -->
 </div>
 
 # About Me 🧑‍💻
@@ -21,7 +21,7 @@ redirect_from:
 <!-- TODO: 草稿，按你的真实经历改 -->
 I'm Haoyang Yu, an undergraduate student at the [School of Information Science and Engineering](https://www.ise.sdu.edu.cn/), [Shandong University](https://www.en.sdu.edu.cn/). I am currently a research intern at [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/).
 
-My research interests lie in **embodied AI** and **robot learning**, especially real-to-sim pipelines that turn real-world robot data into simulated environments and training signal. I am also interested in self-supervised pretraining for scientific machine learning.
+My research interests lie in **embodied AI** and **robot learning**, including vision-language-action (VLA) models, agentic robotics, reinforcement learning, text-to-motion generation and humanoid robots, egocentric learning, and continual learning.
 
 <span class='anchor' id='research'></span>
 
@@ -29,16 +29,20 @@ My research interests lie in **embodied AI** and **robot learning**, especially 
 
 <div class="research-grid">
   <div class="research-card">
-    <strong>Real-to-Sim for Robot Learning</strong>
-    <p>Reconstructing simulated digital twins from real robot videos and generating large-scale trajectories for policy and value-model training.</p>
+    <strong>Vision-Language-Action Models</strong>
+    <p>Generalist robot policies, with reinforcement learning post-training and continual learning of new skills.</p>
   </div>
   <div class="research-card">
-    <strong>Embodied Foundation Models</strong>
-    <p>Vision-language-action models, value models and reinforcement-learning post-training for robotic manipulation.</p>
+    <strong>Agentic Robotics</strong>
+    <p>Coding agents built on multimodal large models as closed-loop policies for long-horizon mobile manipulation.</p>
   </div>
   <div class="research-card">
-    <strong>Scientific Machine Learning</strong>
-    <p>Self-supervised representation learning for PDEs and physical systems.</p>
+    <strong>Humanoid &amp; Text-to-Motion</strong>
+    <p>Generating motion from language and turning it into physically executable humanoid behaviors.</p>
+  </div>
+  <div class="research-card">
+    <strong>Egocentric Learning</strong>
+    <p>Learning from egocentric human video and perception to scale up robot learning.</p>
   </div>
 </div>
 
@@ -58,21 +62,22 @@ My research interests lie in **embodied AI** and **robot learning**, especially 
   <div class="pub-card-meta"><span class="venue">arXiv 2026</span><span class="pub-role">Second author</span></div>
   <strong class="pub-title">CARIO: Coding Agents for Long-Horizon Mobile Manipulation</strong>
   <p class="pub-authors">Honglei Jin, <strong>Haoyang Yu</strong>, Wenshuo Chen, Haozhe Jia, Cheng Liu, Changyuan Wang, Zhuyu Qian, Yuan Zhang, Fei Xu, Debang Zhang, Pinhan Fu, Yutao Yue, Xianda Guo</p>
-  <p class="pub-summary">A general-purpose coding agent serves as the high-level closed-loop policy for long-horizon mobile manipulation, with robot support placed in the tools. Without demonstrations or robot-specific training, it reaches 0.681 mean task progress on 50 BEHAVIOR episodes (vs. 0.520 baseline) and completes a multi-stage task on a real wheeled dual-arm robot.</p>
-  <p class="pub-links"><a href="https://arxiv.org/abs/2612.10357">arXiv</a> <a href="https://arxiv.org/pdf/2612.10357">PDF</a></p>
+  <p class="pub-links"><a href="https://www.dstarai.com/cario/">Project</a> <a href="https://arxiv.org/abs/2612.10357">arXiv</a> <a href="https://arxiv.org/pdf/2612.10357">PDF</a></p>
 </div>
 
 <span class='anchor' id='education'></span>
 
 # Education 🎓
 
-- **Shandong University**, B.Eng. in TODO专业, School of Information Science and Engineering *(20XX.9 – Present)*
+- **Shandong University**, Undergraduate, School of Information Science and Engineering *(2024.9 – Present)*
 
+<!-- 有奖项时取消注释：
 <span class='anchor' id='honors'></span>
 
 # Honors 🏆
 
-- *2023.12* National Award, Intelligent Car 5G Communication Outdoor Competition 2023 <!-- TODO: 核对 -->
+- *2025.xx* 奖项名称
+-->
 
 <span class='anchor' id='contact'></span>
 

@@ -21,10 +21,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Haoyang Yu (于昊洋)"
+  name             : "Haoyang Yu"
   avatar           : "images/android-chrome-512x512.png"  # TODO: 换成你的头像 images/avatar.jpg
   bio              : "Undergraduate @ SDU"
-  location         : "Qingdao, China"  # TODO: 确认所在城市
+  location         : "Qingdao, China"
   employer         :
   pubmed           : 
   googlescholar    :   # TODO: Google Scholar 链接
