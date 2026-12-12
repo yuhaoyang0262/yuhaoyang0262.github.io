@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Haoyang Yu"
-  avatar           : "images/android-chrome-512x512.png"  # TODO: 换成你的头像 images/avatar.jpg
+  avatar           : "images/avatar.jpg"
   bio              : "Undergraduate @ SDU"
   location         : "Qingdao, China"
   employer         :
