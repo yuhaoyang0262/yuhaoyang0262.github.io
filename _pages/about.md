@@ -46,22 +46,20 @@ My research interests lie in **embodied AI** and **robot learning**, especially 
 
 # News 🔥
 
-- *2026.12* My personal homepage is online.
+- *2026.12* Our paper **CARIO** on coding agents for long-horizon mobile manipulation is released on [arXiv](https://arxiv.org/abs/2612.10357).
 <!-- 格式：- *2026.12* One paper is accepted by **XXX 2027**. -->
 
 <span class='anchor' id='publications'></span>
 
 # Publications 📃
 
-<p class="pub-note">* equal contribution &nbsp;&nbsp; † corresponding author</p>
-
-<!-- TODO: 每篇论文复制一个 pub-card -->
+<!-- 新论文：复制一个 pub-card 改内容 -->
 <div class="pub-card">
-  <div class="pub-card-meta"><span class="venue">Under Review</span><span class="pub-role">First author</span></div>
-  <strong class="pub-title">Paper Title (TODO)</strong>
-  <p class="pub-authors"><strong>Haoyang Yu</strong>, Coauthor A, Coauthor B†</p>
-  <p class="pub-summary">One-sentence summary of what the paper does.</p>
-  <p class="pub-links"><a href="#">Paper</a> <a href="#">Project</a> <a href="#">Code</a></p>
+  <div class="pub-card-meta"><span class="venue">arXiv 2026</span><span class="pub-role">Second author</span></div>
+  <strong class="pub-title">CARIO: Coding Agents for Long-Horizon Mobile Manipulation</strong>
+  <p class="pub-authors">Honglei Jin, <strong>Haoyang Yu</strong>, Wenshuo Chen, Haozhe Jia, Cheng Liu, Changyuan Wang, Zhuyu Qian, Yuan Zhang, Fei Xu, Debang Zhang, Pinhan Fu, Yutao Yue, Xianda Guo</p>
+  <p class="pub-summary">A general-purpose coding agent serves as the high-level closed-loop policy for long-horizon mobile manipulation, with robot support placed in the tools. Without demonstrations or robot-specific training, it reaches 0.681 mean task progress on 50 BEHAVIOR episodes (vs. 0.520 baseline) and completes a multi-stage task on a real wheeled dual-arm robot.</p>
+  <p class="pub-links"><a href="https://arxiv.org/abs/2612.10357">arXiv</a> <a href="https://arxiv.org/pdf/2612.10357">PDF</a></p>
 </div>
 
 <span class='anchor' id='education'></span>
