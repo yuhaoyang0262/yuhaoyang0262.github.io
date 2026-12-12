@@ -58,11 +58,14 @@ My research interests lie in **embodied AI** and **robot learning**, including v
 # Publications 📃
 
 <!-- 新论文：复制一个 pub-card 改内容 -->
-<div class="pub-card">
+<div class="pub-card pub-card--img">
+  <a class="pub-img" href="https://www.dstarai.com/cario/"><img src="{{ '/images/cario.jpg' | relative_url }}" alt="CARIO overview"></a>
+  <div class="pub-body">
   <div class="pub-card-meta"><span class="venue">arXiv 2026</span><span class="pub-role">Second author</span></div>
   <strong class="pub-title">CARIO: Coding Agents for Long-Horizon Mobile Manipulation</strong>
   <p class="pub-authors">Honglei Jin, <strong>Haoyang Yu</strong>, Wenshuo Chen, Haozhe Jia, Cheng Liu, Changyuan Wang, Zhuyu Qian, Yuan Zhang, Fei Xu, Debang Zhang, Pinhan Fu, Yutao Yue, Xianda Guo</p>
   <p class="pub-links"><a href="https://www.dstarai.com/cario/">Project</a> <a href="https://arxiv.org/abs/2612.10357">arXiv</a> <a href="https://arxiv.org/pdf/2612.10357">PDF</a></p>
+  </div>
 </div>
 
 <span class='anchor' id='education'></span>

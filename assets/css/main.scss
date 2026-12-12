@@ -367,3 +367,15 @@ h1:before, .anchor:before {
     color: #333; text-decoration: none;
     &:hover { color: #b4472e; border-color: #b4472e; }
 }
+
+/* pub card with teaser image */
+.pub-card--img {
+    display: flex; flex-direction: column; gap: 14px;
+    @include breakpoint($medium) { flex-direction: row; align-items: center; }
+    .pub-img {
+        flex: 0 0 auto;
+        @include breakpoint($medium) { width: 42%; }
+        img { display: block; width: 100%; border-radius: 6px; border: 1px solid #eee; }
+    }
+    .pub-body { flex: 1; min-width: 0; }
+}
