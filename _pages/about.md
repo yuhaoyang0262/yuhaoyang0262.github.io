@@ -76,8 +76,8 @@ I'm Haoyang Yu, an undergraduate student at the [School of Information Science a
 
 - *2026.12* National Scholarship
 - *2026.11* Chinese Mathematics Competitions (CMC), Second Prize (Shandong)
+- *2026.11* National College Smart Car Competition (5G Communication), Second Prize (North Region)
 - *2026.08* National Undergraduate Electronics Design Contest, First Prize (Shandong)
-- *2026* National College Smart Car Competition (5G Communication), Second Prize (North Region)
 - *2025.12* National Scholarship
 - *2025.11* Chinese Mathematics Competitions (CMC), First Prize (Shandong)
 
