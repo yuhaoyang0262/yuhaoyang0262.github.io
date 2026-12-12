@@ -11,7 +11,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 <div class="hero">
-  <h1 class="hero-name">Haoyang Yu <span class="hero-cn">| 于浩洋</span></h1><!-- TODO: 中文名确认 -->
+  <h1 class="hero-name">Haoyang Yu <span class="hero-cn">| 于昊洋</span></h1>
   <p class="hero-role">Undergraduate @ Shandong University · School of Information Science and Engineering</p>
   <p class="hero-motto">“TODO: 写一句你喜欢的话”</p>
 </div>

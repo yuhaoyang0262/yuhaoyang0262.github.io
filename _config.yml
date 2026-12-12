@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Haoyang Yu"
+title                    : "Haoyang Yu (于昊洋)"
 description              : ""
 repository               : "yuhaoyang0262/yuhaoyang0262.github.io"
 google_scholar_stats_use_cdn : true
@@ -21,7 +21,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Haoyang Yu"
+  name             : "Haoyang Yu (于昊洋)"
   avatar           : "images/android-chrome-512x512.png"  # TODO: 换成你的头像 images/avatar.jpg
   bio              : "Undergraduate @ SDU"
   location         : "Qingdao, China"  # TODO: 确认所在城市
