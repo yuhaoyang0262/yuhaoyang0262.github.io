@@ -379,3 +379,18 @@ h1:before, .anchor:before {
     }
     .pub-body { flex: 1; min-width: 0; }
 }
+
+/* ---- fonts: Times New Roman (main) + Comic (secondary) ---- */
+html { font-size: 17px; }  /* Times runs small; bump base size a little */
+.hero-motto,
+.research-card p,
+.venue, .pub-role, .pub-links a, .pub-card-meta,
+.author__bio, .author__urls li, .author__urls a,
+.page__content ul li em:first-child {
+    font-family: $comic;
+}
+.hero-motto { font-style: normal; font-size: .85em; }
+.research-card p { font-size: .8em; }
+.pub-links a { font-size: .8em; }
+.venue { font-size: .95em; font-weight: 400; }
+.page__content ul li em:first-child { font-size: .85em; font-weight: 400; }
