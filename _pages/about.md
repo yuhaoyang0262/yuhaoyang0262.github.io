@@ -46,6 +46,7 @@ I'm Haoyang Yu, an undergraduate student at the [School of Information Science a
 
 # News 🔥
 
+- *2026.12* Our paper **RUABench**, a real-time dynamic manipulation benchmark for robot-use agents, is released on [arXiv](https://arxiv.org/abs/2612.25287).
 - *2026.12* Our paper **CARIO** on coding agents for long-horizon mobile manipulation is released on [arXiv](https://arxiv.org/abs/2612.10357).
 <!-- 格式：- *2026.12* One paper is accepted by **XXX 2027**. -->
 
@@ -54,6 +55,16 @@ I'm Haoyang Yu, an undergraduate student at the [School of Information Science a
 # Publications 📃
 
 <!-- 新论文：复制一个 pub-card 改内容 -->
+<div class="pub-card pub-card--img">
+  <a class="pub-img" href="https://ruabench.github.io/"><img src="{{ '/images/ruabench.jpg' | relative_url }}" alt="RUABench leaderboard starting grid"></a>
+  <div class="pub-body">
+  <div class="pub-card-meta"><span class="venue">arXiv 2026</span></div>
+  <strong class="pub-title">RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents</strong>
+  <p class="pub-authors">RUABench Team: Yixian Zhang, Peihong Wang, Shengbang Liu, Shengjie Ye, Xingyu Liu, Huanming Zhang, Yuzhuo Miao, Mingjie Wei, Le Yu, Chang Ge, <strong>Haoyang Yu</strong>, Weiwen Zhu, Zhiyi He, Zhengye Du, Tianlin Li, Yufan Chen, Bencheng Zhou, Lingkun Long, Yihan Xiao, Tianyi Wang, Zhenyuan Zhou, Maocheng Zuo, Yutong Zhu, Wenhao Tang, Xudong Huang, Qixin Zeng, Quanlu Zhang, Ao Zhou, Kaifeng Zhang, Xiaoxiao Long, Lijun Yue, Weinan Zhang, Guanbin Li, Yufeng Yue, Yaodong Yang, Lun Li, Hongyang Li, Yang Ye, Jianfei Yang, Lin Shao, Liang Lin, Jianlei Yang, Boxun Li, Yu Wang, Wenbo Ding, Feng Gao, Chao Yu</p>
+  <p class="pub-links"><a href="https://ruabench.github.io/">Project</a> <a href="https://arxiv.org/abs/2612.25287">arXiv</a> <a href="https://arxiv.org/pdf/2612.25287">PDF</a> <a href="https://github.com/RLinf/RUABench">Code</a> <a href="https://huggingface.co/datasets/RLinf/RUABench">Data</a></p>
+  </div>
+</div>
+
 <div class="pub-card pub-card--img">
   <a class="pub-img" href="https://www.dstarai.com/cario/"><img src="{{ '/images/cario.jpg' | relative_url }}" alt="CARIO overview"></a>
   <div class="pub-body">
